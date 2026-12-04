@@ -1,0 +1,32 @@
+name: make-video
+on:
+  workflow_dispatch:
+    inputs:
+      file:
+        description: ملف المحتوى
+        default: content/video.json
+  push:
+    paths: ['content/**']
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 20}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: pip install edge-tts
+      - run: npm install
+      - name: Voice and timeline
+        run: python scripts/tts.py "${{ github.event.inputs.file || 'content/video.json' }}"
+      - name: Render
+        run: npm run render
+      - uses: actions/upload-artifact@v4
+        with:
+          name: video
+          path: |
+            out/video.mp4
+            build/subtitles.srt

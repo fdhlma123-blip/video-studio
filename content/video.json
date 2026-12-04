@@ -1,0 +1,10 @@
+{
+  "title": "مثال",
+  "lang": "ar",
+  "voice": "ar-SA-HamedNeural",
+  "scenes": [
+    {"text": "هل تعلم أن الهاتف وحده يكفي لصناعة فيديو احترافي؟", "icon": "Smartphone", "colors": ["#0f172a", "#1d4ed8"]},
+    {"text": "نكتب المحتوى ثم يتولى GitHub كل شيء تلقائياً", "icon": "GitBranch", "colors": ["#1e1b4b", "#7c3aed"]},
+    {"text": "صوت وحركة وترجمة وتصدير بدون أي مفاتيح", "icon": "Sparkles", "colors": ["#052e16", "#16a34a"]}
+  ]
+}
