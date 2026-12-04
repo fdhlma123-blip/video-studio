@@ -1,7 +1,10 @@
-import asyncio, json, subprocess, sys
+import asyncio, json, os, subprocess, sys
 import edge_tts
 
 FPS = 30
+os.makedirs('public/audio', exist_ok=True)
+os.makedirs('build', exist_ok=True)
+os.makedirs('out', exist_ok=True)
 cfg = json.load(open(sys.argv[1], encoding="utf-8"))
 voice = cfg.get("voice", "ar-SA-HamedNeural")
 
