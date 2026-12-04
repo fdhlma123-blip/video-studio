@@ -2,9 +2,51 @@
   "title": "مثال",
   "lang": "ar",
   "voice": "ar-SA-HamedNeural",
+  "format": "vertical",
   "scenes": [
-    {"text": "هل تعلم أن الهاتف وحده يكفي لصناعة فيديو احترافي؟", "icon": "Smartphone", "colors": ["#0f172a", "#1d4ed8"]},
-    {"text": "نكتب المحتوى ثم يتولى GitHub كل شيء تلقائياً", "icon": "GitBranch", "colors": ["#1e1b4b", "#7c3aed"]},
-    {"text": "صوت وحركة وترجمة وتصدير بدون أي مفاتيح", "icon": "Sparkles", "colors": ["#052e16", "#16a34a"]}
+    {
+      "narration": "هل تعلم أن الهاتف وحده يكفي لصناعة فيديو احترافي؟",
+      "bg": "particles", "layout": "center", "camera": "zoomIn", "colors": ["#0f172a", "#1d4ed8"],
+      "elements": [
+        {"type": "shape", "shape": "star", "x": 15, "y": 12, "size": 160, "opacity": 0.35, "enter": "zoomIn", "delay": 0.2, "loop": "spin"},
+        {"type": "shape", "shape": "ring", "x": 88, "y": 85, "size": 260, "fill": "text", "opacity": 0.2, "enter": "pop", "delay": 0.5, "loop": "pulse"},
+        {"type": "illustration", "name": "phone", "size": 520, "enter": "pop", "delay": 0.3, "loop": "float"},
+        {"type": "heading", "text": "فيديو احترافي من هاتفك", "fx": "words", "delay": 0.9},
+        {"type": "badge", "text": "مجاناً بالكامل", "enter": "flipIn", "delay": 1.6, "loop": "glow"}
+      ]
+    },
+    {
+      "narration": "نكتب المحتوى ثم يتولى GitHub كل شيء تلقائياً",
+      "bg": "grid", "layout": "top", "camera": "panLeft", "transition": "slideLeft", "colors": ["#1e1b4b", "#7c3aed"],
+      "elements": [
+        {"type": "shape", "shape": "triangle", "x": 85, "y": 10, "size": 150, "opacity": 0.3, "enter": "rotateIn", "delay": 0.2, "loop": "float"},
+        {"type": "icon", "name": "lucide:GitBranch", "size": 140, "enter": "dropIn", "delay": 0.1, "loop": "wiggle"},
+        {"type": "illustration", "name": "gear", "size": 380, "enter": "zoomIn", "delay": 0.4},
+        {"type": "heading", "text": "GitHub يعمل عنك", "enter": "slideInRight", "delay": 0.8},
+        {"type": "list", "items": ["اكتب الفكرة", "اضغط رفع", "استلم الفيديو"], "delay": 1.4, "stagger": 0.5}
+      ]
+    },
+    {
+      "narration": "صوت وحركة وأرقام وترجمة بدون أي مفاتيح",
+      "bg": "waves", "layout": "center", "camera": "zoomOut", "transition": "wipe", "colors": ["#052e16", "#16a34a"],
+      "elements": [
+        {"type": "shape", "shape": "hexagon", "x": 12, "y": 80, "size": 180, "opacity": 0.25, "enter": "pop", "delay": 0.1, "loop": "bounce"},
+        {"type": "heading", "text": "كل شيء تلقائي", "enter": "fadeDown", "delay": 0.9},
+        {"type": "illustration", "name": "bar_chart", "size": 420, "enter": "blurIn", "delay": 0.2},
+        {"type": "stat", "to": 100, "suffix": "%", "label": "مجاني", "enter": "zoomIn", "delay": 0.5},
+        {"type": "progress", "value": 100, "label": "بدون مفاتيح API", "enter": "fadeUp", "delay": 1.2}
+      ]
+    },
+    {
+      "narration": "جرّب الآن وابدأ أول فيديو لك",
+      "bg": "rays", "layout": "top", "camera": "zoomIn", "transition": "iris", "colors": ["#7c2d12", "#ea580c"],
+      "elements": [
+        {"type": "shape", "shape": "star", "x": 20, "y": 15, "size": 140, "opacity": 0.35, "enter": "zoomIn", "delay": 0.1, "loop": "spin"},
+        {"type": "shape", "shape": "diamond", "x": 85, "y": 88, "size": 150, "opacity": 0.3, "enter": "rotateIn", "delay": 0.3, "loop": "float"},
+        {"type": "illustration", "name": "rocket", "size": 460, "enter": "dropIn", "delay": 0.4},
+        {"type": "heading", "text": "ابدأ الآن", "size": 120, "enter": "pop", "delay": 1.0},
+        {"type": "text", "text": "فيديوهاتك تبدأ من هنا", "enter": "fadeUp", "delay": 1.5}
+      ]
+    }
   ]
 }

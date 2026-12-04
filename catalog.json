@@ -1,0 +1,14 @@
+{
+  "enter": ["fadeUp","fadeDown","slideInLeft","slideInRight","zoomIn","zoomOut","pop","rotateIn","flipIn","blurIn","dropIn","none"],
+  "loop": ["float","bounce","pulse","spin","wiggle","glow"],
+  "transitions": ["fade","slideLeft","slideUp","slideDown","wipe","flip","clock","iris"],
+  "backgrounds": ["gradient","dots","grid","waves","particles","rays"],
+  "layouts": ["center","top","bottom","grid"],
+  "camera": ["none","zoomIn","zoomOut","panLeft","panRight"],
+  "shapes": ["circle","ring","rect","diamond","triangle","star","hexagon","pie","ellipse"],
+  "illustrations": ["phone","laptop","bar_chart","line_chart","building","gear","rocket","bulb","truck","target","person","shield","cart","tools","check","pipe"],
+  "elements": ["heading","text","icon","emoji","shape","illustration","list","stat","badge","divider","progress","image"],
+  "icon_prefixes": ["lucide","fa","md","tb","emoji"],
+  "text_fx": ["none","words","typewriter"],
+  "formats": ["vertical","horizontal","square"]
+}
